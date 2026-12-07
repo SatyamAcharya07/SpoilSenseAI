@@ -126,7 +126,6 @@ SpoilSenseAI/
 - Integrate real-world food storage and transportation datasets.
 - Deploy the application for public access.
 - Develop automated alerts for high-risk shipments.
-
 ## ⚠️ Disclaimer
 
 SpoilSenseAI is an experimental machine learning project intended for educational and decision-support purposes. Its predictions should not be treated as a substitute for laboratory testing, food safety standards, or professional food quality assessments.
